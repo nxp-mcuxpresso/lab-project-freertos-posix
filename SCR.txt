@@ -1,0 +1,9 @@
+NXP Software Content Register
+
+Package: lab-project-freertos-posix
+Version: 1.0
+Outgoing License: BSD-3-Clause
+License File: LICENSE
+Type of Content: source code, header files
+Description and comments: FreeRTOS+POSIX
+Release Location: https://github.com/nxp-mcuxpresso/lab-project-freertos-posix
