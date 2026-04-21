@@ -7,10 +7,10 @@ if (CONFIG_MCUX_COMPONENT_middleware.freertos_posix)
 
     mcux_add_include(
         INCLUDES ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/include
-        INCLUDES ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/include/portable
-        INCLUDES ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/include/portable/nxp
-        INCLUDES ../lab-project-freertos-posix-upstream/include
-        INCLUDES ../lab-project-freertos-posix-upstream/include/private
+                 ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/include/portable
+                 FreeRTOS-Plus-POSIX/include/portable/nxp
+                 ../lab-project-freertos-posix-upstream/include
+                 ../lab-project-freertos-posix-upstream/include/private
     )
 
     mcux_add_source(
@@ -19,7 +19,7 @@ if (CONFIG_MCUX_COMPONENT_middleware.freertos_posix)
             ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX_internal.h
             ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX_types.h
             ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/include/portable/FreeRTOS_POSIX_portable_default.h
-            ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/include/portable/nxp/FreeRTOS_POSIX_portable.h
+            FreeRTOS-Plus-POSIX/include/portable/nxp/FreeRTOS_POSIX_portable.h
             ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/source/FreeRTOS_POSIX_clock.c
             ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/source/FreeRTOS_POSIX_mqueue.c
             ../lab-project-freertos-posix-upstream/FreeRTOS-Plus-POSIX/source/FreeRTOS_POSIX_pthread.c
